@@ -38,10 +38,18 @@ class RespostaEntrada(BaseModel):
     escolheu_verdade: bool
 
 
-class ServicoEntrada(BaseModel): 
-    nome: str = Field(min_length=1, max_length=160)  
-    tipo: str | None = Field(default=None, max_length=40)  
-    telefone: str | None = Field(default=None, max_length=30) 
-    url: str | None = Field(default=None, max_length=300)  
-    descricao: str | None = None 
-    situacoes: list[int] = [] 
+class ServicoEntrada(BaseModel):
+    nome: str = Field(min_length=1, max_length=160)
+    tipo: str | None = Field(default=None, max_length=40)
+    telefone: str | None = Field(default=None, max_length=30)
+    url: str | None = Field(default=None, max_length=300)
+    descricao: str | None = None
+    situacoes: list[int] = []
+
+
+class ProfissionalEntrada(BaseModel):  
+    profissao: str = Field(min_length=2, max_length=60)  
+    registro_profissional: str = Field(min_length=2, max_length=40)  
+    modalidade: str = Field(min_length=2, max_length=20)  
+    disponibilidade: str | None = Field(default=None, max_length=160)  
+    contato: str = Field(min_length=3, max_length=160)  

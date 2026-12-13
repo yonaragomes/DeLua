@@ -6,7 +6,7 @@ from sqlalchemy import text
 
 from .banco import engine
 from .config import ORIGENS_PERMITIDAS
-from .rotas import auth, conteudos, interacoes, afirmacoes, ajuda  # <- mudou
+from .rotas import auth, conteudos, interacoes, afirmacoes, ajuda, profissionais  
 
 app = FastAPI(title="DeLua API", version="1.0.0", description="API do Projeto Integrador DeLua.")
 
@@ -39,7 +39,7 @@ async def erro_de_validacao(request, exc):
     return JSONResponse(status_code=422, content={"detail": mensagem})
 
 
-for modulo in (auth, conteudos, interacoes, afirmacoes, ajuda):  # <- mudou
+for modulo in (auth, conteudos, interacoes, afirmacoes, ajuda, profissionais):  
     app.include_router(modulo.router)
 
 
