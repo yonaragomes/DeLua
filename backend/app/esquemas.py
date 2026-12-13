@@ -1,3 +1,5 @@
+from typing import Literal
+
 from pydantic import BaseModel, EmailStr, Field, model_validator
 
 
@@ -18,3 +20,15 @@ class CadastroEntrada(BaseModel):
 class LoginEntrada(BaseModel):
     identificador: str = Field(min_length=1, max_length=160)
     senha: str = Field(min_length=1, max_length=72)
+
+
+class ConteudoEntrada(BaseModel):
+    tipo: Literal["artigo", "livro", "video"]
+    titulo: str = Field(min_length=1, max_length=200)
+    descricao: str | None = None
+    autor: str | None = Field(default=None, max_length=160)
+    url_externo: str | None = Field(default=None, max_length=300)
+    ano_publicacao: int | None = None
+    destaque: bool = False
+    temas: list[str] = []
+    palavras_chave: list[str] = []

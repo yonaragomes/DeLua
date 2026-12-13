@@ -8,6 +8,7 @@ url = DATABASE_URL
 if url.startswith("postgres://"):
     url = url.replace("postgres://", "postgresql+psycopg2://", 1)
 
+# é a ligação com o banco, criada uma vez só
 engine = create_engine(url, pool_pre_ping=True)
 
 

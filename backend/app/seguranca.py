@@ -20,7 +20,7 @@ def gerar_hash(senha: str) -> str:
 def conferir_senha(senha: str, hash_guardado: str) -> bool:
     return bcrypt.checkpw(senha.encode()[:72], hash_guardado.encode())
 
-
+    
 def criar_token(usuario_id: int) -> str:
     expira = datetime.now(timezone.utc) + timedelta(days=JWT_DIAS)
     return jwt.encode({"sub": str(usuario_id), "exp": expira}, JWT_SECRET, algorithm="HS256")
