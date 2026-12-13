@@ -32,3 +32,7 @@ class ConteudoEntrada(BaseModel):
     destaque: bool = False
     temas: list[str] = []
     palavras_chave: list[str] = []
+
+
+class RespostaEntrada(BaseModel): 
+    escolheu_verdade: bool 
