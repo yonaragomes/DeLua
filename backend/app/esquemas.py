@@ -47,9 +47,13 @@ class ServicoEntrada(BaseModel):
     situacoes: list[int] = []
 
 
-class ProfissionalEntrada(BaseModel):  
-    profissao: str = Field(min_length=2, max_length=60)  
-    registro_profissional: str = Field(min_length=2, max_length=40)  
-    modalidade: str = Field(min_length=2, max_length=20)  
-    disponibilidade: str | None = Field(default=None, max_length=160)  
-    contato: str = Field(min_length=3, max_length=160)  
+class ProfissionalEntrada(BaseModel):
+    profissao: str = Field(min_length=2, max_length=60)
+    registro_profissional: str = Field(min_length=2, max_length=40)
+    modalidade: str = Field(min_length=2, max_length=20)
+    disponibilidade: str | None = Field(default=None, max_length=160)
+    contato: str = Field(min_length=3, max_length=160)
+
+
+class DecisaoEntrada(BaseModel):  
+    status: Literal["aprovado", "recusado"]  
