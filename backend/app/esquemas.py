@@ -34,5 +34,14 @@ class ConteudoEntrada(BaseModel):
     palavras_chave: list[str] = []
 
 
-class RespostaEntrada(BaseModel): 
-    escolheu_verdade: bool 
+class RespostaEntrada(BaseModel):
+    escolheu_verdade: bool
+
+
+class ServicoEntrada(BaseModel): 
+    nome: str = Field(min_length=1, max_length=160)  
+    tipo: str | None = Field(default=None, max_length=40)  
+    telefone: str | None = Field(default=None, max_length=30) 
+    url: str | None = Field(default=None, max_length=300)  
+    descricao: str | None = None 
+    situacoes: list[int] = [] 
