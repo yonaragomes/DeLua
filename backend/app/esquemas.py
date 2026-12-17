@@ -28,6 +28,7 @@ class ConteudoEntrada(BaseModel):
     descricao: str | None = None
     autor: str | None = Field(default=None, max_length=160)
     url_externo: str | None = Field(default=None, max_length=300)
+    imagem_url: str | None = Field(default=None, max_length=300)  
     ano_publicacao: int | None = None
     destaque: bool = False
     temas: list[str] = []
@@ -49,6 +50,12 @@ class ValorEntrada(BaseModel):
     ano: int  
     recorte: str | None = Field(default=None, max_length=80)  
     valor: float  
+
+class FonteEntrada(BaseModel):  
+    titulo: str = Field(min_length=1, max_length=200) 
+    instituicao: str | None = Field(default=None, max_length=120)  
+    url: str | None = Field(default=None, max_length=300)
+    ano: int | None = None  
 
 class ServicoEntrada(BaseModel):
     nome: str = Field(min_length=1, max_length=160)

@@ -1,12 +1,3 @@
-"""Cadastra na Biblioteca todos os conteúdos de um arquivo JSON, usando a API.
-
-Uso (dentro de backend, com o .venv ativo e a API no ar):
-    python cadastrar_conteudos.py banco/03_conteudos.json
-    python cadastrar_conteudos.py banco/03_conteudos.json https://NOME.onrender.com
-
-O script pede o usuário e a senha da conta admin. Conteúdos com um título
-que já existe na Biblioteca são pulados, então dá para rodar de novo sem duplicar.
-"""
 import getpass
 import json
 import sys

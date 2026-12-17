@@ -33,7 +33,7 @@ def responder(
 ):
     """Registra a escolha e devolve se acertou, a explicação e as fontes."""
     a = db.execute(
-        text("SELECT eh_verdade, explicacao FROM afirmacao WHERE id = :id"),
+        text("SELECT eh_verdade, explicacao, explicacao_erro FROM afirmacao WHERE id = :id"),  
         {"id": afirmacao_id},
     ).mappings().first()
     if a is None:
@@ -66,6 +66,6 @@ def responder(
     return {
         "acertou": acertou,
         "eh_verdade": a["eh_verdade"],
-        "explicacao": a["explicacao"],
+        "explicacao": a["explicacao"] if acertou else (a["explicacao_erro"] or a["explicacao"]), 
         "fontes": [dict(f) for f in fontes],
     }

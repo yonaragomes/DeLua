@@ -4,7 +4,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from ..banco import get_db
-from ..esquemas import IndicadorEntrada, ValorEntrada
+from ..esquemas import FonteEntrada, IndicadorEntrada, ValorEntrada
 from ..seguranca import exigir_admin
 
 router = APIRouter(prefix="/api", tags=["Dados sociais"])
@@ -29,6 +29,19 @@ def listar_fontes(db: Session = Depends(get_db)):
     """As fontes cadastradas (o admin precisa do id para criar um indicador)."""
     return [dict(l) for l in db.execute(text("SELECT id, titulo, instituicao, url, ano FROM fonte ORDER BY id")).mappings()]
 
+@router.post("/fontes", status_code=201) 
+def cadastrar_fonte(dados: FonteEntrada, admin: dict = Depends(exigir_admin), db: Session = Depends(get_db)):  
+    """Cadastra uma fonte (só a equipe). Devolve a fonte com o id, para usar em indicadores e afirmações."""  
+    linha = db.execute(  
+        text(  
+            """INSERT INTO fonte (titulo, instituicao, url, ano)  
+               VALUES (:titulo, :instituicao, :url, :ano)
+               RETURNING id, titulo, instituicao, url, ano"""  
+        ),  
+        dados.model_dump(), 
+    ).mappings().one()  
+    db.commit()  
+    return dict(linha)  
 
 @router.get("/indicadores")
 def listar(db: Session = Depends(get_db)):

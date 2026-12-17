@@ -10,7 +10,7 @@ router = APIRouter(prefix="/api/conteudos", tags=["Conteúdos (Biblioteca)"])
 
 CONSULTA = """
 SELECT c.id, c.tipo, c.titulo, c.descricao, c.autor, c.url_externo, c.ano_publicacao,
-       c.destaque, c.criado_em,
+       c.imagem_url, c.destaque, c.criado_em, 
        COALESCE((SELECT array_agg(t.nome ORDER BY t.nome)
                  FROM conteudo_tema ct JOIN tema t ON t.id = ct.tema_id
                  WHERE ct.conteudo_id = c.id), '{}') AS temas,
@@ -102,9 +102,9 @@ def cadastrar(dados: ConteudoEntrada, admin: dict = Depends(exigir_admin), db: S
     try:
         novo_id = db.execute(
             text(
-                """INSERT INTO conteudo (tipo, titulo, descricao, autor, url_externo,
+                """INSERT INTO conteudo (tipo, titulo, descricao, autor, url_externo, imagem_url,
                                          ano_publicacao, destaque, cadastrado_por)
-                   VALUES (:tipo, :titulo, :descricao, :autor, :url_externo,
+                   VALUES (:tipo, :titulo, :descricao, :autor, :url_externo, :imagem_url,
                            :ano_publicacao, :destaque, :admin)
                    RETURNING id"""
             ),
@@ -124,7 +124,7 @@ def editar(conteudo_id: int, dados: ConteudoEntrada, admin: dict = Depends(exigi
         alterou = db.execute(
             text(
                 """UPDATE conteudo SET tipo = :tipo, titulo = :titulo, descricao = :descricao,
-                                       autor = :autor, url_externo = :url_externo,
+                                       autor = :autor, url_externo = :url_externo, imagem_url = :imagem_url,
                                        ano_publicacao = :ano_publicacao, destaque = :destaque
                    WHERE id = :id"""
             ),

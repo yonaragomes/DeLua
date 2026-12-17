@@ -43,9 +43,3 @@ for modulo in (auth, conteudos, interacoes, afirmacoes, indicadores, ajuda, prof
     app.include_router(modulo.router) 
 
 
-@app.get("/api/saude", tags=["Sistema"])
-def saude():
-    """Responde ok se a API está no ar e enxerga o banco."""
-    with engine.connect() as conexao:
-        conexao.execute(text("SELECT 1"))
-    return {"ok": True}

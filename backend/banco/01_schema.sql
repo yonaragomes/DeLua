@@ -49,6 +49,7 @@ CREATE TABLE conteudo (
     descricao TEXT,
     autor VARCHAR(160),
     url_externo VARCHAR(300),
+    imagem_url VARCHAR(300),
     ano_publicacao INTEGER,
     destaque BOOLEAN NOT NULL DEFAULT FALSE,
     cadastrado_por INTEGER NOT NULL,
@@ -96,6 +97,7 @@ CREATE TABLE afirmacao (
     enunciado TEXT NOT NULL,
     eh_verdade BOOLEAN NOT NULL,
     explicacao TEXT NOT NULL,
+    explicacao_erro TEXT, 
     FOREIGN KEY (tema_id) REFERENCES tema (id)
 );
 
