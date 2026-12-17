@@ -1,0 +1,759 @@
+[
+  {
+    "tipo": "artigo",
+    "titulo": "Gênero: uma categoria útil de análise histórica.",
+    "descricao": "Texto clássico que apresenta o gênero como uma categoria importante para compreender a história e as relações de poder. A autora explica como as diferenças entre homens e mulheres são construídas socialmente e influenciam a organização da sociedade.",
+    "autor": "Joan Wallach Scott.",
+    "url_externo": "https://cursosextensao.usp.br/pluginfile.php/822429/mod_resource/content/2/G%C3%8ANERO%2C%20UMA%20CATEGORIA%20%C3%9ATIL%20PARA%20AN%C3%81LISE%20HIST%C3%93RICA%20%20.pdf",
+    "ano_publicacao": 1986,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "O que é lugar de fala?",
+    "descricao": "Livro que explica o conceito de lugar de fala e mostra como as experiências sociais influenciam a maneira como cada pessoa participa dos debates. A obra destaca a importância de ouvir grupos historicamente silenciados.",
+    "autor": "Djamila Ribeiro.",
+    "url_externo": "https://www.record.com.br/products/lugar-de-fala",
+    "ano_publicacao": 2017,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Mulheres, raça e classe.",
+    "descricao": "Obra que apresenta a relação entre racismo, sexismo e desigualdade social na história. Angela Davis analisa a luta das mulheres e mostra como raça e classe influenciam suas experiências.",
+    "autor": "Angela Davis.",
+    "url_externo": "https://piape.prograd.ufsc.br/files/2020/07/Angela-Davis-Mulheres-ra%C3%A7a-e-classe-Boitempo.pdf",
+    "ano_publicacao": 1981,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Por um feminismo afro-latino-americano.",
+    "descricao": "Coletânea que reúne textos importantes de Lélia Gonzalez sobre racismo, feminismo e cultura. A obra apresenta reflexões fundamentais para compreender as experiências das mulheres negras na América Latina.",
+    "autor": "Lélia Gonzalez; organização de Flávia Rios e Márcia Lima.",
+    "url_externo": "https://mulherespaz.org.br/site/wp-content/uploads/2021/06/feminismo-afro-latino-americano.pdf",
+    "ano_publicacao": 2020,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Quarto de despejo: diário de uma favelada.",
+    "descricao": "Livro escrito a partir dos diários de Carolina Maria de Jesus, que registra a vida na favela, a pobreza e a desigualdade social. A obra apresenta a realidade de uma mulher negra que transforma sua experiência em testemunho literário.",
+    "autor": "Carolina Maria de Jesus.",
+    "url_externo": "https://dpid.cidadaopg.sp.gov.br/pde/arquivos/1623677495235~Quarto%20de%20Despejo%20-%20Maria%20Carolina%20de%20Jesus.pdf.pdf",
+    "ano_publicacao": 1960,
+    "destaque": false,
+    "temas": [
+      "classe",
+      "raça",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Tudo sobre o amor: novas perspectivas.",
+    "descricao": "Livro que discute o amor como uma prática que envolve respeito, cuidado, responsabilidade e diálogo. A autora questiona comportamentos aprendidos socialmente e propõe relações mais saudáveis.",
+    "autor": "bell hooks.",
+    "url_externo": "https://editoraelefante.com.br/produto/tudo-sobre-o-amor",
+    "ano_publicacao": 2000,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "relacionamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Olhos d’água.",
+    "descricao": "Coletânea de contos que retrata experiências de mulheres negras e pessoas em situações de desigualdade. A obra aborda memória, identidade, violência, afeto e resistência.",
+    "autor": "Conceição Evaristo.",
+    "url_externo": "https://files.ufgd.edu.br/arquivos/arquivos/78/NEAB/Grupo%20de%20Estudos/7.%20EVARISTO,%20Concei%C3%A7%C3%A3o%20-%20Olhos%20dagua.pdf",
+    "ano_publicacao": 2014,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "classe",
+      "gênero"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Gênero, patriarcado, violência.",
+    "descricao": "Obra que analisa as relações entre gênero, patriarcado e violência. A autora explica como estruturas sociais contribuem para manter desigualdades e situações de opressão contra as mulheres.",
+    "autor": "Heleieth I. B. Saffioti.",
+    "url_externo": "https://fpabramo.org.br/wp-content/uploads/2021/10/5-genero_web.pdf",
+    "ano_publicacao": 2004,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "O feminismo é para todo mundo: políticas arrebatadoras.",
+    "descricao": "Livro introdutório que apresenta o feminismo como uma luta pela igualdade e pelo fim das opressões. A autora aborda relacionamentos, educação, trabalho e convivência social.",
+    "autor": "bell hooks.",
+    "url_externo": "https://www.amazon.com.br/dp/8501115592?lv=shuf&channelId=425&plpRedirect=mhFallback",
+    "ano_publicacao": 2000,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "relacionamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "empoderamento",
+    "descricao": "Um livro que aborda o empoderamento, incentivando a autoconfiança, o amor- próprio e o reconhecimento do próprio valor. A obra busca inspirar os leitores a acreditarem em si mesmos, superarem limitações e conquistarem sua independência, mostrando a importância de conhecer seus direitos, expressar suas opiniões e ocupar seu espaço na sociedade.",
+    "autor": "Joice Berth.",
+    "url_externo": "https://www2.unifap.br/neab/files/2021/01/Empoderamento-Feminismos-Plurais-Joice-Berth.pdf",
+    "ano_publicacao": 2018,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "raça",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Pequeno manual antirracista",
+    "descricao": "Livro que apresenta caminhos cotidianos para reconhecer e combater o racismo. Em capítulos breves, discute negritude, branquitude, violência racial, cultura e responsabilidade coletiva.",
+    "autor": "Djamila Ribeiro.",
+    "url_externo": "https://cogetes.epsjv.fiocruz.br/storage/ANEXO_SOCIOLOGIA_2%C2%BAANO_PEQUENO_MANUAL_ANTIRRACISTA_RIBEIRO_DJAMILA-v_5f0659881d9e4.pdf",
+    "ano_publicacao": 2019,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "classe",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Para educar crianças feministas",
+    "descricao": "Livro que propõe maneiras de educar crianças com igualdade e sem estereótipos de gênero. A autora apresenta sugestões sobre divisão de tarefas, autonomia, respeito e educação.",
+    "autor": "Chimamanda Ngozi Adichie.",
+    "url_externo": "https://www.companhiadasletras.com.br/9788535928518-para-educar-criancas-feministas",
+    "ano_publicacao": 2017,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Sejamos todos feministas",
+    "descricao": "Ensaio que explica por que a igualdade de gênero diz respeito a toda a sociedade. A autora utiliza experiências pessoais para discutir estereótipos e expectativas sociais.",
+    "autor": "Chimamanda Ngozi Adichie.",
+    "url_externo": "https://professor.pucgoias.edu.br/sitedocente/admin/arquivosUpload/7771/material/LIVRO%20Sejamos-Todos-Feministas.pdf",
+    "ano_publicacao": 2014,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "relacionamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "E eu não sou uma mulher?",
+    "descricao": "Obra fundamental do feminismo negro que analisa como racismo e sexismo atuaram conjuntamente na experiência histórica das mulheres negras.",
+    "autor": "bell hooks.",
+    "url_externo": "https://www.amazon.com.br/dp/8501117404?lv=shuf&channelId=425&plpRedirect=mhFallback",
+    "ano_publicacao": 1981,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Na minha pele",
+    "descricao": "Livro de memórias e reflexões em que Lázaro Ramos aborda identidade, racismo, representatividade e convivência. A obra convida o leitor a refletir sobre preconceitos cotidianos.",
+    "autor": "Lázaro Ramos.",
+    "url_externo": "https://www.sedes.org.br/Departamentos/Psicanalise/pdf/Na%20minha%20pele%20-%20Lazaro%20Ramos.pdf",
+    "ano_publicacao": 2017,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "comportamento",
+      "geração"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "O papel das relações raciais no mercado de trabalho brasileiro",
+    "descricao": "Artigo que analisa como relações raciais, gênero e classe influenciam a entrada de mulheres negras e brancas no mercado de trabalho formal.",
+    "autor": "Cláudia Aparecida Avelar Ferreira; Simone Costa Nunes; Jair Nascimento Santos.",
+    "url_externo": "https://www.scielo.br/j/cebape/a/dzsSJpc9j7sp4BJLcZ5TRfc/?format=html&lang=en&ilang=pt_BR",
+    "ano_publicacao": 2023,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Desigualdades no mercado de trabalho brasileiro",
+    "descricao": "Artigo que propõe medir a precarização do trabalho considerando sexo e raça ou cor. A análise destaca desigualdades enfrentadas pelas mulheres negras.",
+    "autor": "Barbara Cobo; Beatriz Menezes Marques de Oliveira.",
+    "url_externo": "https://www.scielo.br/j/rbepop/a/gHLpjmPqmbGjYXd9jbRJbxB/?format=pdf&lang=pt",
+    "ano_publicacao": 2024,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Movimento feminista negro, ação coletiva e incidência em políticas",
+    "descricao": "Artigo que discute a organização coletiva de mulheres negras e sua atuação na formulação de políticas públicas.",
+    "autor": "Mônica de Cássia Costa Silva; Carla Bronzo; Flávia de Paula Duque Brasil.",
+    "url_externo": "https://www.scielo.br/j/ref/a/gGmvXYWYXB8FGQLHxNpTyrc/?lang=pt",
+    "ano_publicacao": 2024,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "O que tem de novo nas novas formas de trabalho?",
+    "descricao": "Artigo que analisa mudanças recentes nas formas de trabalho a partir da economia política feminista. Discute exploração, discriminação e desigualdade.",
+    "autor": "Lygia Sabbag Fares; Margarita Olivera; Beatriz Schwenck; Giovanna Angeloti.",
+    "url_externo": "https://www.scielo.br/j/ts/a/dd7C6yWDs7rmHMqd59XcLwr/?lang=pt",
+    "ano_publicacao": 2025,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "raça",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Trabalho invisível, sobrecarga real",
+    "descricao": "Estudo que investiga a sobrecarga do trabalho doméstico não remunerado e suas diferenças entre homens e mulheres.",
+    "autor": "Ariane Cedraz Morais; Tânia Maria de Araújo; Paloma de Sousa Pinho; Jules Ramon Brito Teixeira; Cíntia Maria Moraes Carneiro.",
+    "url_externo": "https://www.scielo.br/j/rbso/a/7rZKXXcqpJvMrkmJ6n4MyTM/abstract/?lang=pt",
+    "ano_publicacao": 2026,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "Precisamos falar com os homens?",
+    "descricao": "Documentário que investiga como estereótipos de gênero são construídos e reproduzidos na sociedade. O conteúdo convida à reflexão sobre comportamentos machistas.",
+    "autor": "ONU Mulheres Brasil e PapodeHomem.",
+    "url_externo": null,
+    "ano_publicacao": 2016,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "relacionamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "Igualdade de gênero",
+    "descricao": "Vídeo educativo que explica como estereótipos aprendidos desde a infância limitam escolhas e oportunidades.",
+    "autor": "ONU Mulheres Brasil.",
+    "url_externo": null,
+    "ano_publicacao": 2016,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "O perigo de uma história única",
+    "descricao": "Palestra que mostra como conhecer apenas uma narrativa sobre pessoas ou culturas pode produzir estereótipos e interpretações incompletas.",
+    "autor": "Chimamanda Ngozi Adichie; TED.",
+    "url_externo": null,
+    "ano_publicacao": 2009,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "comportamento",
+      "geração"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Racismo, sexismo e desigualdade no Brasil",
+    "descricao": "Coletânea de reflexões sobre as relações entre racismo, sexismo e desigualdade no Brasil. A autora apresenta críticas às estruturas que dificultam a participação social das mulheres negras.",
+    "autor": "Sueli Carneiro.",
+    "url_externo": "https://www.geledes.org.br/racismo-sexismo-e-desigualdade-no-brasil",
+    "ano_publicacao": 2011,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Quem tem medo do feminismo negro?",
+    "descricao": "Livro que reúne textos sobre racismo, machismo e experiências de mulheres negras. A obra apresenta reflexões sobre representatividade, identidade e desigualdade.",
+    "autor": "Djamila Ribeiro.",
+    "url_externo": "https://www.companhiadasletras.com.br/9788535931136-quem-tem-medo-do-feminismo-negro",
+    "ano_publicacao": 2018,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Meu crespo é de rainha",
+    "descricao": "Livro ilustrado que valoriza a beleza dos cabelos crespos e a autoestima de meninas negras. A obra incentiva o reconhecimento da identidade e da diversidade.",
+    "autor": "bell hooks.",
+    "url_externo": "https://www.colegioequipejf.com.br/site/uploads/arquivos_conteudo_aluno/4925/1605496441KQwbfmyM.pdf",
+    "ano_publicacao": 1999,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Eu sou Malala",
+    "descricao": "Autobiografia que conta a trajetória de Malala na defesa do direito à educação das meninas. A obra aborda resistência, violência e participação social.",
+    "autor": "Malala Yousafzai e Christina Lamb.",
+    "url_externo": "https://www.companhiadasletras.com.br/9788535923438-eu-sou-malala-1281/p?srsltid=AY6E963LMP0S4sN8ML747obhDLKw4c_j0rPaRinff-NYRUQOEb7EjAJc",
+    "ano_publicacao": 2013,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Gênero, raça, classe: opressões cruzadas e convergências na",
+    "descricao": "Artigo que discute como gênero, raça e classe se cruzam na produção das desigualdades sociais. O texto ajuda a compreender a interseccionalidade.",
+    "autor": "Flávia Biroli e Luis Felipe Miguel.",
+    "url_externo": "https://www.redalyc.org/pdf/7488/748879433003.pdf",
+    "ano_publicacao": 2015,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "raça",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Ativismo feminista negro no Brasil",
+    "descricao": "Artigo que analisa a trajetória do ativismo feminista negro no Brasil e sua contribuição para o debate sobre gênero, raça e desigualdade.",
+    "autor": "Cristiano Rodrigues e Viviane Gonçalves Freitas.",
+    "url_externo": "https://www.scielo.br/j/rbcpol/a/NFdhTdVVLSRPHzdDzVpBYMq/abstract/?lang=pt",
+    "ano_publicacao": 2021,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Informação e interseccionalidade na Biblioteconomia",
+    "descricao": "Artigo que discute representatividade e interseccionalidade na produção e organização da informação, destacando a importância de diferentes perspectivas sociais.",
+    "autor": "conferir os autores na página do periódico antes de cadastrar.",
+    "url_externo": "https://www.scielo.br/j/pci/a/Xr9LxjWr4GgsvTHKRnNMWTf/?lang=pt",
+    "ano_publicacao": 2024,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Mulheres negras: um retrato da discriminação racial no Brasil",
+    "descricao": "Publicação que reúne informações sobre discriminação racial e sexual e apresenta aspectos sociais relacionados à vida das mulheres negras no Brasil.",
+    "autor": "Conselho Nacional dos Direitos da Mulher.",
+    "url_externo": "https://bibliotecadigital.mj.gov.br/handle/1/13624?locale=pt_BR",
+    "ano_publicacao": 2001,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "Projeto As Simoas: ancestralidade é o hoje",
+    "descricao": "Vídeo que aborda ancestralidade, memória e valorização da história de mulheres negras. O material pode apoiar conversas sobre identidade, cultura e resistência.",
+    "autor": "Projeto As Simoas.",
+    "url_externo": null,
+    "ano_publicacao": null,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "Relatos de mulheres negras sobre o mercado de trabalho",
+    "descricao": "Vídeo com relatos sobre experiências de mulheres negras no mercado de trabalho. O conteúdo permite discutir oportunidades, discriminação e representatividade profissional.",
+    "autor": "conferir no canal de publicação.",
+    "url_externo": null,
+    "ano_publicacao": null,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "A categoria político-cultural de amefricanidade",
+    "descricao": "Texto que apresenta o conceito de amefricanidade e discute a influência das experiências africanas e indígenas na formação cultural da América Latina.",
+    "autor": "Lélia Gonzalez.",
+    "url_externo": "https://negrasoulblog.wordpress.com/wp-content/uploads/2016/04/a-categoria-polc3adtico-cultural-de-amefricanidade-lelia-gonzales1.pdf",
+    "ano_publicacao": 1988,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "O movimento negro educador",
+    "descricao": "Livro que apresenta o movimento negro como produtor de conhecimentos e transformações educacionais. A obra destaca a importância da luta antirracista na construção de uma educação mais justa.",
+    "autor": "Nilma Lino Gomes.",
+    "url_externo": "https://www.livrariavozes.com.br/omovimentonegroeducador",
+    "ano_publicacao": 2017,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "geração",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "A mulher na sociedade de classes: mito e realidade.",
+    "descricao": "Obra clássica que analisa a posição das mulheres na sociedade capitalista e mostra como as desigualdades de gênero se relacionam com as relações de classe e com o mundo do trabalho.",
+    "autor": "Heleieth I. B. Saffioti.",
+    "url_externo": "https://expressaopopular.com.br/livraria/9788577432318mulher-na-sociedade-de-classes-a-mito-e-realidade/",
+    "ano_publicacao": 1969,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "trabalho"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Um teto todo seu.",
+    "descricao": "Ensaio que reflete sobre as condições materiais necessárias para que as mulheres possam produzir literatura e participar da vida intelectual. Discute autonomia, acesso à educação e desigualdade.",
+    "autor": "Virginia Woolf.",
+    "url_externo": "https://cursosextensao.usp.br/pluginfile.php/856748/mod_resource/content/1/Um%20Teto%20Todo%20Seu%20-%20Virginia%20Woolf.pdf",
+    "ano_publicacao": 1929,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "educação",
+      "cultura"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "O segundo sexo.",
+    "descricao": "Obra fundamental do pensamento feminista que investiga como a condição das mulheres é construída social e historicamente. A autora questiona papéis e expectativas atribuídos às mulheres.",
+    "autor": "Simone de Beauvoir.",
+    "url_externo": "https://www.amazon.com.br/dp/B07PLMNQBD?lv=shuf&channelId=425&plpRedirect=mhFallback",
+    "ano_publicacao": 1949,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "sociedade"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Feminismo em comum: para todas, todes e todos.",
+    "descricao": "Livro introdutório que apresenta o feminismo como uma prática de transformação social. Aborda desigualdade, democracia, diálogo e a importância de combater diferentes formas de opressão.",
+    "autor": "Marcia Tiburi.",
+    "url_externo": "https://www.amazon.com.br/dp/8501113514?lv=shuf&channelId=425&plpRedirect=mhFallback",
+    "ano_publicacao": 2018,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "política",
+      "participação social"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Calibã e a bruxa: mulheres, corpo e acumulação primitiva.",
+    "descricao": "Estudo histórico que relaciona a formação do capitalismo ao controle do trabalho e dos corpos das mulheres. A obra discute divisão sexual do trabalho, poder e desigualdade.",
+    "autor": "Silvia Federici.",
+    "url_externo": "https://editoraelefante.com.br/produto/caliba-e-a-bruxa/?srsltid=AY6E961JGbLW4fdvj3eajrxnwfjxf1j-yycnDFhV4f0yl5wba3RUAaCI",
+    "ano_publicacao": 2004,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "história"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Interseccionalidade.",
+    "descricao": "Livro que explica a interseccionalidade como ferramenta para compreender como diferentes relações de poder, como racismo, sexismo e desigualdade econômica, atuam em conjunto.",
+    "autor": "Patricia Hill Collins e Sirma Bilge.",
+    "url_externo": "https://cursosextensao.usp.br/pluginfile.php/843831/mod_resource/content/3/Patricia%20Hill%20Collins%20-%20Interseccionalidade%20(oficial).pdf",
+    "ano_publicacao": 2016,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "classe"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Ensinando a transgredir: a educação como prática da liberdade.",
+    "descricao": "Obra que discute uma educação crítica, participativa e comprometida com a liberdade. A autora relaciona ensino, diversidade, raça, gênero e transformação social.",
+    "autor": "bell hooks.",
+    "url_externo": "https://www.ufrb.edu.br/ppgcom/images/bell_hooks_-_Ensinando_a_Transgredir_1.pdf",
+    "ano_publicacao": 1994,
+    "destaque": false,
+    "temas": [
+      "educação",
+      "gênero",
+      "raça"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "A invenção das mulheres: construindo um sentido africano para os discursos ocidentais de gênero.",
+    "descricao": "Obra que questiona a aplicação universal de categorias ocidentais de gênero e analisa como contexto histórico e cultural influencia a organização das sociedades.",
+    "autor": "Oyèrónkẹ́ Oyěwùmí.",
+    "url_externo": "https://www.professores.uff.br/ricardobasbaum/wp-content/uploads/sites/164/2022/05/Oyewumi_Oyeronke_A_Invencao_das_Mulheres.pdf",
+    "ano_publicacao": 1997,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "cultura",
+      "raça"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Memórias da plantação: episódios de racismo cotidiano.",
+    "descricao": "Livro que reúne reflexões sobre experiências cotidianas de racismo, discriminação e exclusão. A autora aborda como o racismo afeta a identidade, a autoestima e as relações sociais, dando visibilidade às experiências de pessoas negras, especialmente mulheres negras.",
+    "autor": "Grada Kilomba.",
+    "url_externo": "https://sites.ufpe.br/wp-content/uploads/sites/146/2023/04/KILOMBA-Grada-Memorias-da-Plantacao-Livro.pdf",
+    "ano_publicacao": 2019,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "identidade",
+      "comportamento"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "A liberdade é uma luta constante.",
+    "descricao": "Obra que reúne artigos, discursos e entrevistas de Angela Davis sobre movimentos sociais e lutas por justiça. A autora relaciona o feminismo negro, o combate ao racismo e a defesa dos direitos humanos, destacando a importância da resistência coletiva para transformar a sociedade.",
+    "autor": "Angela Davis; organização de Frank Barat.",
+    "url_externo": "https://www.boitempoeditorial.com.br/produto/a-liberdade-e-uma-luta-constante-152410?srsltid=AY6E962kunxuQhapF-TwUWGu--WgflyyE2EVpXfm7TBi0SuDO1I30K6S",
+    "ano_publicacao": 2018,
+    "destaque": false,
+    "temas": [
+      "raça",
+      "gênero",
+      "direitos humanos",
+      "política"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "Sobrevivi... posso contar.",
+    "descricao": "Livro autobiográfico em que Maria da Penha relata sua experiência de violência doméstica e sua trajetória em busca de justiça. A obra mostra a importância da denúncia, da proteção às vítimas e da luta pelo direito das mulheres a uma vida livre de violência.",
+    "autor": "Maria da Penha Maia Fernandes.",
+    "url_externo": "https://armazemdacultura.com.br/products/sobrevivi-posso-contar?srsltid=AY6E963rUf-K-saxeLZcQ4rAEPw2u8pVv2EOCc8_7TA2BtxA-uTwPRyg&variant=55905631115",
+    "ano_publicacao": 2015,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "violência",
+      "direitos das mulheres"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "livro",
+    "titulo": "A vida invisível de Eurídice Gusmão.",
+    "descricao": "Romance que acompanha a vida de duas irmãs em uma sociedade marcada por expectativas tradicionais sobre o papel das mulheres. A narrativa apresenta as limitações impostas às mulheres, especialmente no casamento, na vida familiar e na realização de seus próprios sonhos, questionando a invisibilidade feminina na sociedade.",
+    "autor": "Martha Batalha.",
+    "url_externo": "https://minhapequenafeminista.com.br/produto/a-vida-invisivel-de-euridice-gusmao/",
+    "ano_publicacao": 2016,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "sociedade",
+      "autonomia"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "We Should All Be Feminists (Sejamos todos feministas).",
+    "descricao": "Palestra em que Chimamanda Ngozi Adichie apresenta reflexões sobre o feminismo e a importância da igualdade de gênero. A autora utiliza experiências pessoais para mostrar como estereótipos e expectativas sociais influenciam a vida das mulheres. O vídeo convida à reflexão sobre preconceitos, oportunidades e a construção de uma sociedade mais justa.",
+    "autor": "Chimamanda Ngozi Adichie; TEDxEuston.",
+    "url_externo": "https://www.ted.com/talks/chimamanda_ngozi_adichie_we_should_all_be_feminists",
+    "ano_publicacao": 2012,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "comportamento",
+      "igualdade",
+      "direitos das mulheres"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "artigo",
+    "titulo": "Progress on the Sustainable Development Goals: The Gender Snapshot 2024.",
+    "descricao": "Relatório que apresenta dados e análises sobre a situação das mulheres e meninas no mundo. Aborda desigualdades na educação, pobreza, participação política, violência, trabalho doméstico e acesso a direitos. O material permite compreender os desafios que ainda precisam ser enfrentados para alcançar a igualdade de gênero.",
+    "autor": "ONU Mulheres e Departamento de Assuntos Econômicos e Sociais das Nações Unidas (UN DESA).",
+    "url_externo": "https://unstats.un.org/sdgs/gender-snapshot/2024/",
+    "ano_publicacao": 2024,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "classe",
+      "educação",
+      "direitos das mulheres",
+      "participação política"
+    ],
+    "palavras_chave": []
+  },
+  {
+    "tipo": "video",
+    "titulo": "My daughter, Malala (Minha filha, Malala).",
+    "descricao": "Palestra em que Ziauddin Yousafzai conta a trajetória de sua filha, Malala, e sua luta pelo direito das meninas à educação. O vídeo apresenta reflexões sobre igualdade de oportunidades, liberdade, autonomia e a importância de apoiar as mulheres e meninas na busca por seus direitos.",
+    "autor": "Ziauddin Yousafzai; TED.",
+    "url_externo": "https://www.ted.com/talks/ziauddin_yousafzai_my_daughter_malala",
+    "ano_publicacao": 2014,
+    "destaque": false,
+    "temas": [
+      "gênero",
+      "educação",
+      "direitos das meninas",
+      "geração"
+    ],
+    "palavras_chave": []
+  }
+]
